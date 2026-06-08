@@ -1,6 +1,7 @@
 import pytest
 from src import core
 
+
 def test_init():
     e = core.Engine()
     assert e.running is False
